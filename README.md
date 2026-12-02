@@ -23,7 +23,7 @@ I am a Data Science undergraduate at SLIIT and a freelance software developer fo
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline using customer browsing behavior to predict purchase intent and uncover customer segments. | Python, scikit-learn, Pandas, NumPy, Matplotlib |
-| [**Python for Data Science**](https://sayurupabasara.github.io/python-for-data-science/) | A learning and practice repository for Python-based data science concepts and workflows. | Python, CSS |
+| [**Python for Data Science**](https://sayurupabasara.github.io/python-for-data-science/) | A learning and practice repository for Python-based data science concepts and workflows. | Python, HTML, CSS, JavaScript |
 | [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and final results. | Java, Spring Boot, React, JWT, MS SQL Server |
 | [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | Vehicle parking management system with interactive real-time slot booking and billing history tracking. | Java, Spring Boot, React, MySQL |
 | [**Interactive Probability & Statistics**](https://sayurupabasara.github.io/Interactive-P-and-S/) | Probability and Statistics interactive canvas for visual learning! | HTML, CSS, JavaScript |
