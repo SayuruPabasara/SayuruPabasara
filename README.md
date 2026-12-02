@@ -14,7 +14,7 @@
   <a href="#background">Background</a>
 </p>
 
-I am a Data Science undergraduate at SLIIT and a freelance software developer focused on backend engineering, full-stack web applications, and applied machine learning. I build data-driven software that turns complex problems into practical, measurable outcomes.
+I am a Data Science undergraduate at SLIIT and a freelance software developer focused on backend engineering, full-stack web applications, and applied machine learning. I build data-driven software and practical web systems, combining strong software engineering foundations with hands-on experience in machine learning and analytics.
 
 ---
 
@@ -22,9 +22,10 @@ I am a Data Science undergraduate at SLIIT and a freelance software developer fo
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline on the UCI Online Shoppers dataset for purchase-intention analysis. | Python, scikit-learn, Pandas, NumPy, Matplotlib |
-| [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and results. | Java, Spring Boot, React, MySQL |
-| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | Vehicle parking management system with interactive real-time slot booking and billing history. | Java, Spring Boot, React, MySQL |
+| [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline using customer browsing behavior to predict purchase intent and uncover customer segments. | Python, scikit-learn, Pandas, NumPy, Matplotlib |
+| [**Python for Data Science**](https://github.com/SayuruPabasara/python-for-data-science) | A learning and practice repository for Python-based data science concepts and workflows. | Python, CSS |
+| [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and final results. | Java, Spring Boot, React, JWT, MS SQL Server |
+| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | Vehicle parking management system with interactive real-time slot booking and billing history tracking. | Java, Spring Boot, React, MySQL |
 | [**Interactive Probability & Statistics**](https://github.com/SayuruPabasara/Interactive-P-and-S) | Probability and Statistics interactive canvas for visual learning! | HTML, CSS, JavaScript |
 
 ---
