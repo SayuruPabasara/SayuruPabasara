@@ -23,10 +23,10 @@ I am a Data Science undergraduate at SLIIT and a freelance software developer fo
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | <img src="https://img.shields.io/badge/Machine_Learning-7C3AED?style=flat-square" alt="Machine Learning" /><br>End-to-end classification and clustering pipeline using customer behavior data. | Python, scikit-learn, cuML, RAPIDS |
-| [**Python for Data Science**](https://sayurupabasara.github.io/python-for-data-science/) | <img src="https://img.shields.io/badge/Learning-2563EB?style=flat-square" alt="Learning canvas" /><br>A learning and practice repository for Python-based data science concepts and workflows. | Python, HTML, CSS, Jupyter Notebook |
+| [**Python for Data Science**](https://sayurupabasara.github.io/python-for-data-science/) | <img src="https://img.shields.io/badge/Learning/canvas-2563EB?style=flat-square" alt="Learning" /><br>A learning and practice repository for Python-based data science concepts and workflows. | Python, HTML, CSS, Jupyter Notebook |
 | [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | <img src="https://img.shields.io/badge/Web_App-0F766E?style=flat-square" alt="Web-App" /><br>Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and results. | Java, Spring Boot, React, Vite, MySQL |
-| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | <img src="https://img.shields.io/badge/Web_App-EA580C?style=flat-square" alt="Web-App" /><br>Vehicle parking management system with interactive real-time slot booking and billing history. | Java, Spring Boot, MySQL |
-| [**Interactive Probability & Statistics**](https://sayurupabasara.github.io/Interactive-P-and-S/) | <img src="https://img.shields.io/badge/Learning-D946EF?style=flat-square" alt="Learning" /><br>Probability and Statistics interactive canvas for visual learning! | HTML, CSS, JavaScript |
+| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | <img src="https://img.shields.io/badge/Web_App-0F766E?style=flat-square" alt="Web-App" /><br>Vehicle parking management system with interactive real-time slot booking and billing history. | Java, Spring Boot, MySQL |
+| [**Interactive Probability & Statistics**](https://sayurupabasara.github.io/Interactive-P-and-S/) | <img src="https://img.shields.io/badge/Learning/canvas-2563EB?style=flat-square" alt="Learning" /><br>Probability and Statistics interactive canvas for visual learning! | HTML, CSS, JavaScript |
 
 ---
 
