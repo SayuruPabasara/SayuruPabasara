@@ -14,7 +14,7 @@
   <a href="#background">Background</a>
 </p>
 
-I am a Data Science undergraduate at SLIIT and a freelance software developer focused on backend engineering, full-stack web applications, and applied machine learning. I build data-driven software and practical web systems, combining strong software engineering foundations with hands-on experience in machine learning and analytics.
+I am a Data Science undergraduate at SLIIT and a freelance software developer focused on backend engineering, full-stack web applications, and applied machine learning. I build data-driven software and practical systems across Python, Java, React, and cloud-ready environments.
 
 ---
 
@@ -22,11 +22,11 @@ I am a Data Science undergraduate at SLIIT and a freelance software developer fo
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline using customer browsing behavior to predict purchase intent and uncover customer segments. | Python, scikit-learn, Pandas, NumPy, Matplotlib |
-| [**Python for Data Science**](https://sayurupabasara.github.io/python-for-data-science/) | A learning and practice repository for Python-based data science concepts and workflows. | Python, HTML, CSS, JavaScript |
-| [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and final results. | Java, Spring Boot, React, JWT, MS SQL Server |
-| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | Vehicle parking management system with interactive real-time slot booking and billing history tracking. | Java, Spring Boot, React, MySQL |
-| [**Interactive Probability & Statistics**](https://sayurupabasara.github.io/Interactive-P-and-S/) | Probability and Statistics interactive canvas for visual learning! | HTML, CSS, JavaScript |
+| [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | <img src="https://img.shields.io/badge/Type-Machine_Learning-7C3AED?style=flat-square" alt="Machine Learning" /><br>End-to-end classification and clustering pipeline using customer behavior data. | Python, scikit-learn, cuML, RAPIDS |
+| [**Python for Data Science**](https://sayurupabasara.github.io/python-for-data-science/) | <img src="https://img.shields.io/badge/Type-Learning-2563EB?style=flat-square" alt="Learning" /><br>A learning and practice repository for Python-based data science concepts and workflows. | Python, HTML, CSS, Jupyter Notebook |
+| [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | <img src="https://img.shields.io/badge/Type-Web_App-0F766E?style=flat-square" alt="Web App" /><br>Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and results. | Java, Spring Boot, React, Vite, MySQL |
+| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | <img src="https://img.shields.io/badge/Type-Academic_Project-EA580C?style=flat-square" alt="Academic Project" /><br>Vehicle parking management system with interactive real-time slot booking and billing history. | Java, Spring Boot, MySQL |
+| [**Interactive Probability & Statistics**](https://sayurupabasara.github.io/Interactive-P-and-S/) | <img src="https://img.shields.io/badge/Type-Educational_Web_App-D946EF?style=flat-square" alt="Educational Web App" /><br>Probability and Statistics interactive canvas for visual learning! | HTML, CSS, JavaScript |
 
 ---
 
