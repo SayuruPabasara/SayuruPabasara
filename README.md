@@ -10,11 +10,12 @@
 
 <p align="center">
   <a href="#featured-projects">Featured Projects</a> ·
+  <a href="#learning--educational-resources">Learning & Educational Resources</a> ·
   <a href="#technical-skills">Technical Skills</a> ·
   <a href="#background">Background</a>
 </p>
 
-I am a Data Science undergraduate at SLIIT and a freelance software developer focused on backend engineering, full-stack web applications, and applied machine learning. I build data-driven software and practical systems across Python, Java, React, and cloud-ready environments.
+I am a Data Science undergraduate at SLIIT and a freelance software developer focused on backend engineering, full-stack web applications, and applied machine learning. I build data-driven software and practical applications that solve real-world problems through clean architecture, thoughtful design, and modern technology.
 
 ---
 
@@ -22,11 +23,18 @@ I am a Data Science undergraduate at SLIIT and a freelance software developer fo
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline using customer behavior data.<br> <img src="https://img.shields.io/badge/Machine_Learning-7C3AED?style=flat-square" alt="Machine Learning" /><br>| Python, scikit-learn, cuML, RAPIDS |
-| [**Python for Data Science**](https://sayurupabasara.github.io/python-for-data-science/) | A learning and practice repository for Python-based data science concepts and workflows.<br><img src="https://img.shields.io/badge/Learning/canvas-2563EB?style=flat-square" alt="Learning" /><br> | Python, HTML, CSS, Jupyter Notebook |
-| [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and results.<br><img src="https://img.shields.io/badge/Web_App-0F766E?style=flat-square" alt="Web-App" /><br> | Java, Spring Boot, React, Vite, MySQL |
-| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | Vehicle parking management system with interactive real-time slot booking and billing history. <br><img src="https://img.shields.io/badge/Web_App-0F766E?style=flat-square" alt="Web-App" /><br>| Java, Spring Boot, MySQL |
-| [**Interactive Probability & Statistics**](https://sayurupabasara.github.io/Interactive-P-and-S/) | Probability and Statistics interactive canvas for visual learning!<br><img src="https://img.shields.io/badge/Learning/canvas-2563EB?style=flat-square" alt="Learning" /><br> | HTML, CSS, JavaScript |
+| [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline using customer browsing data to predict purchase intent and discover customer segments. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and results. | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111827) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) |
+| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | Vehicle parking management system with interactive real-time slot booking and billing history. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) |
+
+---
+
+## Learning & Educational Resources
+
+| Resource | Description |
+| :--- | :--- |
+| [**Python for Data Science**](https://sayurupabasara.github.io/python-for-data-science/) | A learning and practice repository covering Python-based data science concepts and workflows. |
+| [**Interactive Probability & Statistics**](https://sayurupabasara.github.io/Interactive-P-and-S/) | An interactive visual canvas for learning probability and statistics concepts. |
 
 ---
 
