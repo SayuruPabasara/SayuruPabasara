@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="#featured-projects">Featured Projects</a> ·
-  <a href="#learning--educational-resources">Learning & Educational Resources</a> ·
-  <a href="#technical-skills">Technical Skills</a> ·
+  <a href="#featured-projects">Featured Projects</a> •
+  <a href="#learning--educational-resources">Learning & Educational Resources</a> •
+  <a href="#technical-skills">Technical Skills</a> •
   <a href="#background">Background</a>
 </p>
 
