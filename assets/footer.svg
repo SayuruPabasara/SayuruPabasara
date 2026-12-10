@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080C12"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65DCEB"/>
+      <stop offset="1" stop-color="#9B8CFF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#AAB0CC" stroke-opacity=".07"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="150" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="150" rx="16" fill="url(#grid)"/>
+  <path d="M0 112 C170 72 270 145 440 105 S720 65 900 105 S1080 145 1200 88" stroke="url(#accent)" stroke-opacity=".7" stroke-width="2">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 112 C170 72 270 145 440 105 S720 65 900 105 S1080 145 1200 88;M0 92 C170 130 270 65 440 100 S720 140 900 95 S1080 68 1200 110;M0 112 C170 72 270 145 440 105 S720 65 900 105 S1080 145 1200 88"/>
+  </path>
+  <path d="M0 125 C180 90 300 145 470 115 S760 82 930 120 S1090 138 1200 108" stroke="#65DCEB" stroke-opacity=".25" stroke-width="1">
+    <animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0 125 C180 90 300 145 470 115 S760 82 930 120 S1090 138 1200 108;M0 108 C180 140 300 92 470 120 S760 142 930 105 S1090 80 1200 125;M0 125 C180 90 300 145 470 115 S760 82 930 120 S1090 138 1200 108"/>
+  </path>
+  <g fill="#0D1723" stroke="url(#accent)" stroke-width="2" filter="url(#glow)">
+    <circle cx="160" cy="85" r="4"><animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="390" cy="105" r="5"><animate attributeName="r" values="4;7;4" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="80" r="4"><animate attributeName="r" values="3;6;3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="890" cy="105" r="5"><animate attributeName="r" values="4;7;4" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1090" cy="84" r="4"><animate attributeName="r" values="3;6;3" dur="3.2s" repeatCount="indefinite"/></circle>
+  </g>
+  <circle r="3" fill="#F0FDFF" filter="url(#glow)">
+    <animateMotion dur="9s" repeatCount="indefinite" path="M20 110 C180 75 290 140 450 105 S740 65 900 105 S1080 140 1180 90"/>
+  </circle>
+  <path d="M0 149H1200" stroke="url(#accent)" stroke-opacity=".6"/>
+</svg>
