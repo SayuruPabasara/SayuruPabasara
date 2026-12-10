@@ -17,17 +17,17 @@
 
 I am a Data Science undergraduate at SLIIT and a freelance software developer focused on backend engineering, full-stack web applications, and applied machine learning. I build data-driven software and practical applications that solve real-world problems through clean architecture, thoughtful design, and modern technology.
 
----
+
 
 ## Featured Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline using customer browsing data to predict purchase intent and discover customer segments. | ![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-| [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and results. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111827) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | Vehicle parking management system with interactive real-time slot booking and billing history. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827) |
+| [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline using customer browsing data to predict purchase intent and discover customer segments. | Jupyter notebook, Python, FastAPI, Streamlit |
+| [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and results. | Java, Spring Boot, React, Vite, T-SQL |
+| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | Vehicle parking management system with interactive real-time slot booking and billing history. | Java, Spring Boot, HTML, CSS, JavaScript |
 
----
+
 
 ## Learning & Educational Resources
 
@@ -36,7 +36,7 @@ I am a Data Science undergraduate at SLIIT and a freelance software developer fo
 | [**Python for Data Science**](https://sayurupabasara.github.io/python-for-data-science/) | A learning and practice repository covering Python-based data science concepts and workflows. |
 | [**Interactive Probability & Statistics**](https://sayurupabasara.github.io/Interactive-P-and-S/) | An interactive visual canvas for learning probability and statistics concepts. |
 
----
+
 
 ## Technical Skills
 
@@ -46,7 +46,9 @@ I am a Data Science undergraduate at SLIIT and a freelance software developer fo
 - **Databases:** MySQL, MS SQL Server
 - **Tools & Environment:** Git, GitHub, Linux
 
----
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111827) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
 
 ## Background
 
