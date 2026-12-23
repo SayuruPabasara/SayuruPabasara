@@ -1,4 +1,4 @@
-<p align="center">
+<img width="1365" height="612" alt="image" src="https://github.com/user-attachments/assets/086cfd5d-d2ad-4855-ac78-28cc3f04b620" /><p align="center">
   <img src="assets/hero.svg" width="100%" alt="Sayuru Eragoda — Data Science Undergraduate and Software Developer" />
 </p>
 
@@ -25,7 +25,7 @@ I am a Data Science undergraduate at SLIIT and a freelance software developer fo
 | :--- | :--- | :--- |
 | [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline using customer browsing data to predict purchase intent and discover customer segments. | Jupyter Notebook, Python, FastAPI, Streamlit |
 | [**AwardHub**](https://github.com/SayuruPabasara/AwardHub) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and results. | Java, Spring Boot, React, Vite, T-SQL |
-| [**ParkNow**](https://github.com/Academic-Projects-SLIIT/ParkNow-Vehicle-parking-management-system) | Vehicle parking management system with interactive real-time slot booking and billing history. | Java, Spring Boot, HTML, CSS, JavaScript |
+| [**ParkNow**](https://parknow-rppx.onrender.com) | Vehicle parking management system with interactive real-time slot booking and billing history. | Java, Spring Boot, HTML, CSS, JavaScript |
 
 
 
