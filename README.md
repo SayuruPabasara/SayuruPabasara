@@ -1,4 +1,4 @@
-<img width="1365" height="612" alt="image" src="https://github.com/user-attachments/assets/086cfd5d-d2ad-4855-ac78-28cc3f04b620" /><p align="center">
+<p align="center">
   <img src="assets/hero.svg" width="100%" alt="Sayuru Eragoda — Data Science Undergraduate and Software Developer" />
 </p>
 
