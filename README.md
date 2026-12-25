@@ -23,7 +23,7 @@ I am a Data Science undergraduate at SLIIT and a freelance software developer fo
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Online Shoppers' Purchase Intention Prediction**](https://github.com/SayuruPabasara/Online-Shopping-Purchase-Intention-Prediction) | End-to-end classification and clustering pipeline using customer browsing data to predict purchase intent and discover customer segments. | Jupyter Notebook, Python, FastAPI, Streamlit |
+| [**Online Shoppers' Purchase Intention Prediction**](https://online-shopping-purchase-intention-prediction.streamlit.app) | End-to-end classification and clustering pipeline using customer browsing data to predict purchase intent and discover customer segments. | Jupyter Notebook, Python, FastAPI, Streamlit |
 | [**AwardHub**](https://awardhub.onrender.com) | Role-based web application for managing award events, candidate nominations, document verification, public voting, judge evaluations, and results. | Java, Spring Boot, React, Vite, T-SQL |
 | [**ParkNow**](https://parknow-rppx.onrender.com) | Vehicle parking management system with interactive real-time slot booking and billing history. | Java, Spring Boot, HTML, CSS, JavaScript |
 
